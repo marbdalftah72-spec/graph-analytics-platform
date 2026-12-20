@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graph-analytics-platform"
+version = "1.0.0"
+description = "Pure-stdlib graph analytics platform: algorithms, centrality, communities, reporting, CLI and API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+graph-analytics = "graph_analytics.cli:main"
+
+[tool.setuptools]
+packages = ["graph_analytics"]
