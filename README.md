@@ -96,3 +96,21 @@ MIT — see [LICENSE](LICENSE).
 ![Graph Analytics Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=graph-analytics-platform&theme=tokyonight&hide_border=true)
 
 [🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+
+---
+
+## Logo and Walkthrough
+
+<p align="center">
+  <img src="assets/logo.svg" alt="Graph Analytics Platform logo" width="180">
+</p>
+
+The hub-and-satellites mark in [`assets/logo.svg`](assets/logo.svg) reflects
+the platform's centrality and community analysis; usage notes are in
+[`docs/logo-and-visuals.md`](docs/logo-and-visuals.md). A runnable tour of
+both ideas is in
+[`examples/centrality_community_walkthrough.py`](examples/centrality_community_walkthrough.py):
+
+```bash
+python3 examples/centrality_community_walkthrough.py
+```
